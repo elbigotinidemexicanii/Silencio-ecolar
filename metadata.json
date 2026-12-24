@@ -1,0 +1,6 @@
+{
+  "name": "Silencio Escolar",
+  "description": "Juego de terror en primera persona donde Luisa debe sobrevivir en silencio en su primaria, vigilar a Carrie por las cámaras del celular y escapar con la llave de la dirección.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
